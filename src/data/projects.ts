@@ -93,8 +93,8 @@ export const projects: Project[] = [
     status: 'soon',
     statusLabel: { es: 'Beta dic 2026', en: 'Beta Dec 2026' },
     description: {
-      es: 'Vuelve a los videos, links y capturas que guardas para después.',
-      en: 'Get back to the videos, links and screenshots you save for later.',
+      es: 'Guarda links, videos y capturas desde cualquier app y encuéntralos al toque.',
+      en: 'Save links, videos and screenshots from any app and find them in a snap.',
     },
     meta: { es: 'iOS · Android', en: 'iOS · Android' },
     route: 'popback',

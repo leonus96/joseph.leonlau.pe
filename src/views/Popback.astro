@@ -12,67 +12,67 @@ const beta = popback.betaUrl || `mailto:${site.email}?subject=Popback%20beta`;
 
 const t = {
   es: {
-    title: 'Popback — Lo que guardas, sí vuelve',
-    description: 'Popback arma sesiones cortas con los videos, links y capturas que guardas, y te las ofrece antes de scrollear. Beta en diciembre de 2026.',
-    how: 'Cómo funciona', privacy: 'Privacidad', joinShort: 'Únete a la beta',
+    title: 'Popback — Guárdalo todo. Encuéntralo al toque.',
+    description: 'Guarda links, videos, posts y capturas de pantalla desde cualquier app y encuéntralos con una palabra. Sin cuenta. Para Android y iPhone.',
+    how: 'Cómo funciona', privacy: 'Privacidad', support: 'Soporte', joinShort: 'Únete a la beta',
     kicker: 'Beta cerrada · diciembre 2026',
-    h1: 'Lo que guardas, sí vuelve.',
-    lead: 'Videos, links, artículos y capturas que guardas para después. Popback arma sesiones que caben en tu tiempo libre y te las ofrece antes de ponerte a scrollear.',
+    h1: 'Guárdalo todo. Encuéntralo al toque.',
+    lead: 'Links, videos, posts, artículos y capturas de pantalla en un solo baúl. Guarda desde cualquier app con Compartir y encuéntralo después con una palabra.',
     cta: 'Quiero probar la beta',
-    chips: ['Android', 'iPhone', 'Gratis en la beta', 'Sin cuenta'],
-    mockQ: '¿Cuánto tiempo tienes?', mockCta: 'Arrancar sesión de 10 min',
-    mockSaved: 'guardado hace 3 días',
-    problemH: 'Guardas todo. Y casi nunca vuelves.',
-    problemP: '“Ver más tarde” en YouTube, guardados de TikTok e Instagram, capturas, links que te mandas por WhatsApp. Popback no compite en guardar: te ayuda a terminar lo que guardaste.',
-    problemChips: ['Ver más tarde', 'Guardados', 'Capturas', 'Links en WhatsApp'],
-    howH: 'Sesiones cortas, en el momento justo.',
+    chips: ['Android', 'iPhone', 'Gratis, con Pro opcional', 'Sin cuenta'],
+    mockQ: '¿Qué estás buscando?', mockQuery: 'cena rápida', mockCats: ['Recetas', 'Ideas', 'Videos'], mockCta: '3 cosas encontradas',
+    mockSaved: 'guardado hace un mes',
+    problemH: 'Lo guardaste. ¿Pero dónde?',
+    problemP: 'Cada app guarda por su lado, sin buscador y sin orden. Encontrar “esa receta que vi hace un mes” termina en scrollear guardados. Popback lo junta todo en un solo lugar.',
+    problemChips: ['Ver más tarde', 'Guardados', 'Capturas', 'Links en tus chats'],
+    howH: 'Un toque para guardar. Una palabra para encontrar.',
     steps: [
-      { k: '01 · Sesión', h: '“Tengo 10 minutos”', p: 'Elige 5, 10, 15 o 30 minutos y Popback arma una tanda que cabe en ese tiempo.' },
-      { k: '02 · Antes de scrollear', h: 'Tu yo del pasado te dejó 3 cosas (4 min).', p: 'Al abrir TikTok, Instagram o YouTube, te ofrece primero lo que guardaste. En Android es automático; en iPhone, con Atajos.' },
-      { k: '03 · Triaje', h: '¿Todavía vale la pena?', p: 'Lo que cumple 14 días sin revisar pasa a una pantalla de deslizar: revisar ahora, posponer 7 días o descartar.' },
-      { k: '04 · Recordatorio', h: 'Tienes 12 minutos de cosas para hoy.', p: 'Un aviso diario a la hora que elijas, siempre en minutos reales.' },
-      { k: '05 · Guardar', h: 'Desde donde estés.', p: 'Con el botón Compartir, desde la galería o pegando un link o texto. Y aprende cuánto te toma cada cosa.' },
+      { k: '01 · Guardar', h: 'Desde cualquier app.', p: 'Toca Compartir y elige popback. También desde la galería o pegando un link o texto.' },
+      { k: '02 · Buscar', h: 'Escribe una palabra y aparece.', p: 'Busca en títulos, textos, autores, etiquetas y notas, sin importar tildes. Filtra por categoría, plataforma o tipo.' },
+      { k: '03 · Capturas', h: 'Lo que dice la imagen también se busca.', p: 'Tu teléfono lee el texto de tus capturas de pantalla para que las encuentres por lo que dicen.' },
+      { k: '04 · Ordenar', h: 'Cada cosa en su lugar.', p: 'Categorías que puedes cambiar a tu gusto, y los hashtags se vuelven etiquetas.' },
+      { k: '05 · Popback Pro', h: 'La IA ordena tu baúl por ti.', p: 'Elige la categoría, pone etiquetas y escribe un resumen de cada cosa. También con lo que ya tenías guardado.' },
     ],
-    doneK: 'Al terminar', doneH: 'Todo revisado. Tu yo del futuro te debe una.',
-    privK: 'Privada por diseño', privH: 'Lo tuyo se queda en tu teléfono.', privLink: 'Leer la política de privacidad',
+    doneK: 'Redescubrir', doneH: '¿Tienes 10 minutos?', doneP: 'Elige 5, 10, 15 o 30 y Popback arma una tanda con lo que todavía no viste.',
+    privK: 'Privada por diseño', privH: 'Tu baúl vive en tu teléfono.', privLink: 'Leer la política de privacidad',
     priv: [
-      { h: 'Sin cuenta, sin servidor', p: 'No hay login. Tu cola vive en una base de datos en el teléfono.' },
-      { h: 'Analítica anónima', p: 'Solo contamos uso de forma anónima. Nunca URLs, títulos ni lo que escribes.' },
-      { h: 'Permisos explicados', p: 'Cada permiso dice para qué es antes de pedírtelo.' },
+      { h: 'Sin cuenta', p: 'No hay registro ni contraseña. Lo que guardas queda en una base de datos en tu teléfono.' },
+      { h: 'La IA es opcional', p: 'Solo con Pro, el contenido de lo que guardas pasa por la IA para ordenarlo. La apagas cuando quieras.' },
+      { h: 'Sin anuncios', p: 'No vendemos tus datos. Los eventos de uso son anónimos y nunca llevan links, títulos ni lo que escribes.' },
     ],
-    betaH: 'Entra a la beta.', betaP: 'Beta cerrada desde el 3 de diciembre de 2026 en Android y iPhone. Lugares limitados.', betaCta: 'Quiero mi lugar',
+    betaH: 'Entra a la beta.', betaP: 'Beta cerrada en Android y iPhone. Lugares limitados.', betaCta: 'Quiero mi lugar',
     footer: 'Un proyecto de Joseph León', more: 'Más proyectos',
   },
   en: {
-    title: 'Popback — What you save comes back',
-    description: 'Popback builds short sessions from the videos, links and screenshots you save, and offers them before you start scrolling. Beta in December 2026.',
-    how: 'How it works', privacy: 'Privacy', joinShort: 'Join the beta',
+    title: 'Popback — Save it all. Find it in a snap.',
+    description: 'Save links, videos, posts and screenshots from any app and find them with one word. No account. For Android and iPhone. App in Spanish.',
+    how: 'How it works', privacy: 'Privacy', support: 'Support', joinShort: 'Join the beta',
     kicker: 'Closed beta · December 2026',
-    h1: 'What you save comes back.',
-    lead: 'Videos, links, articles and screenshots you save for later. Popback builds sessions that fit your free time and offers them right before you start scrolling.',
+    h1: 'Save it all. Find it in a snap.',
+    lead: 'Links, videos, posts, articles and screenshots in one place. Save from any app with Share and find it later with one word. The app is in Spanish.',
     cta: 'I want to try the beta',
-    chips: ['Android', 'iPhone', 'Free during beta', 'No account'],
-    mockQ: 'How much time do you have?', mockCta: 'Start a 10 min session',
-    mockSaved: 'saved 3 days ago',
-    problemH: 'You save everything. And rarely go back.',
-    problemP: 'YouTube “Watch later”, TikTok and Instagram saves, screenshots, links you send yourself on WhatsApp. Popback doesn’t compete on saving: it helps you finish what you saved.',
-    problemChips: ['Watch later', 'Saved', 'Screenshots', 'WhatsApp links'],
-    howH: 'Short sessions, at the right moment.',
+    chips: ['Android', 'iPhone', 'Free, with optional Pro', 'No account'],
+    mockQ: 'What are you looking for?', mockQuery: 'quick dinner', mockCats: ['Recipes', 'Ideas', 'Videos'], mockCta: '3 things found',
+    mockSaved: 'saved a month ago',
+    problemH: 'You saved it. But where?',
+    problemP: 'Every app keeps its own saves, with no search and no order. Finding “that recipe from a month ago” ends in scrolling. Popback puts it all in one place.',
+    problemChips: ['Watch later', 'Saved', 'Screenshots', 'Links in your chats'],
+    howH: 'One tap to save. One word to find.',
     steps: [
-      { k: '01 · Session', h: '“I have 10 minutes”', p: 'Pick 5, 10, 15 or 30 minutes and Popback builds a batch that fits.' },
-      { k: '02 · Before you scroll', h: 'Past you left you 3 things (4 min).', p: 'When you open TikTok, Instagram or YouTube, it offers what you saved first. Automatic on Android; on iPhone, with Shortcuts.' },
-      { k: '03 · Triage', h: 'Still worth it?', p: 'Anything unreviewed for 14 days goes to a swipe screen: review now, snooze 7 days or discard.' },
-      { k: '04 · Reminder', h: 'You have 12 minutes of things for today.', p: 'A daily nudge at the time you choose, always in real minutes.' },
-      { k: '05 · Save', h: 'From anywhere.', p: 'From the Share button, your gallery, or by pasting a link or text. It learns how long each thing takes you.' },
+      { k: '01 · Save', h: 'From any app.', p: 'Tap Share and pick popback. Or save from your gallery, or paste a link or text.' },
+      { k: '02 · Search', h: 'Type a word and there it is.', p: 'Search titles, text, authors, tags and notes, accents or not. Filter by category, platform or type.' },
+      { k: '03 · Screenshots', h: 'What the image says is searchable too.', p: 'Your phone reads the text in your screenshots so you can find them by what they say.' },
+      { k: '04 · Organize', h: 'Everything in its place.', p: 'Categories you can change to suit you, and hashtags become tags.' },
+      { k: '05 · Popback Pro', h: 'AI organizes it for you.', p: 'It picks the category, adds tags and writes a summary of each thing. Works on what you already saved, too.' },
     ],
-    doneK: 'When you finish', doneH: 'All caught up. Future you owes you one.',
-    privK: 'Private by design', privH: 'Your stuff stays on your phone.', privLink: 'Read the privacy policy',
+    doneK: 'Rediscover', doneH: 'Got 10 minutes?', doneP: 'Pick 5, 10, 15 or 30 and Popback builds a batch of things you haven’t seen yet.',
+    privK: 'Private by design', privH: 'Your stuff lives on your phone.', privLink: 'Read the privacy policy',
     priv: [
-      { h: 'No account, no server', p: 'There is no login. Your queue lives in a database on your phone.' },
-      { h: 'Anonymous analytics', p: 'We only count usage anonymously. Never URLs, titles or anything you write.' },
-      { h: 'Permissions explained', p: 'Every permission says what it is for before asking.' },
+      { h: 'No account', p: 'No sign-up, no password. What you save stays in a database on your phone.' },
+      { h: 'AI is optional', p: 'Only with Pro does the content of what you save go through AI to be sorted. Turn it off any time.' },
+      { h: 'No ads', p: 'We don’t sell your data. Usage events are anonymous and never carry links, titles or anything you write.' },
     ],
-    betaH: 'Join the beta.', betaP: 'Closed beta from December 3, 2026 on Android and iPhone. Limited spots.', betaCta: 'Save my spot',
+    betaH: 'Join the beta.', betaP: 'Closed beta on Android and iPhone. Limited spots.', betaCta: 'Save my spot',
     footer: 'A project by Joseph León', more: 'More projects',
   },
 }[lang];
@@ -123,7 +123,7 @@ const appJsonLd = {
           </ul>
         </div>
 
-        <div aria-hidden="true" class="relative h-[400px] w-full max-w-[460px] shrink-0 md:h-[500px]">
+        <div aria-hidden="true" class="relative h-[450px] w-full max-w-[460px] shrink-0 md:h-[500px]">
           <div class="absolute top-[30px] left-[30px] h-[150px] w-[78%] rounded-[26px] bg-[#3D5AFE]" style="transform:rotate(7deg)"></div>
           <div class="absolute top-[48px] left-[10px] h-[150px] w-[78%] rounded-[26px] bg-[#C6F432]" style="transform:rotate(-6deg)"></div>
           <div class="absolute top-[70px] left-[16px] flex w-[88%] gap-3 rounded-[26px] bg-[#FF5B4A] p-3 text-[#111018]" style="transform:rotate(-1.5deg)">
@@ -140,12 +140,12 @@ const appJsonLd = {
           </div>
           <div class="absolute top-[240px] left-0 flex w-full flex-col gap-4 rounded-[32px] bg-[#26242F] p-5 md:top-[260px] md:p-6">
             <span class="pb-h text-lg text-white md:text-[22px]">{t.mockQ}</span>
-            <div class="grid grid-cols-4 gap-2.5">
-              {[5, 10, 15, 30].map((m) => (
-                <div class:list={['flex h-[64px] flex-col items-center justify-center rounded-3xl md:h-[76px]', m === 10 ? 'bg-[#FFD23F] text-[#111018]' : 'bg-[#111018] text-white']}>
-                  <span class="pb-h text-xl md:text-2xl">{m}</span><span class="text-xs">min</span>
-                </div>
-              ))}
+            <span class="flex h-14 items-center gap-3 rounded-full bg-white px-5 text-[15px] font-semibold text-[#111018] md:text-base">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 5 5" /></svg>
+              {t.mockQuery}
+            </span>
+            <div class="flex flex-wrap gap-2">
+              {t.mockCats.map((c, i) => <span class:list={['pb-chip', i === 0 ? 'bg-[#FFD23F] text-[#111018]' : 'bg-[#111018] text-white']}>{c}</span>)}
             </div>
             <span class="pb-pill h-14 justify-center bg-[#FF5B4A] text-[14px] text-[#111018] md:text-[15px]">{t.mockCta} →</span>
           </div>
@@ -182,6 +182,7 @@ const appJsonLd = {
           <article class="flex flex-col gap-3.5 rounded-[32px] bg-[#F3F2F7] p-6 md:p-8">
             <span class="pb-label text-[#55536A]">{t.doneK}</span>
             <h3 class="pb-h m-0 text-[21px] leading-[1.1] md:text-[26px]">{t.doneH}</h3>
+            <p class="m-0 text-[15px] leading-[22px] md:text-base md:leading-6">{t.doneP}</p>
           </article>
         </div>
       </div>
@@ -224,6 +225,7 @@ const appJsonLd = {
         <span class="pxlabel text-[#a9a2bf]">© 2026 Popback · {t.footer}</span>
         <div class="flex flex-wrap gap-5">
           <a class="pxlabel text-[#f3eedf]" href={privacyHref}>{t.privacy}</a>
+          <a class="pxlabel text-[#f3eedf]" href={`mailto:${site.email}?subject=Popback`}>{t.support}: {site.email}</a>
           <a class="pxlabel text-[#f3eedf]" href={`${path('home', lang)}#proyectos`}>{t.more}</a>
         </div>
       </div>
